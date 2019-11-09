@@ -1,2 +1,3 @@
+- [Social Plugins - Documentation - Facebook for Developers](https://developers.facebook.com/docs/plugins)
 - [seeden/react-facebook](https://github.com/seeden/react-facebook)
 - [TypeCtrl/ngx-github-buttons](https://github.com/TypeCtrl/ngx-github-buttons)
