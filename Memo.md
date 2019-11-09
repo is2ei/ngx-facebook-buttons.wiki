@@ -1,4 +1,5 @@
 - [Social Plugins - Documentation - Facebook for Developers](https://developers.facebook.com/docs/plugins)
+- [Angular Library with ng-packagr - The Startup - Medium](https://medium.com/swlh/angular-library-with-ng-packagr-13f20ed202bd)
 - [Complete beginner guide to publish an Angular library to npm. ✨](https://medium.com/@esanjiv/complete-beginner-guide-to-publish-an-angular-library-to-npm-d42343801660)https://github.com/is2ei/ngx-facebook/wiki/_new
 - [seeden/react-facebook](https://github.com/seeden/react-facebook)
 - [TypeCtrl/ngx-github-buttons](https://github.com/TypeCtrl/ngx-github-buttons)
